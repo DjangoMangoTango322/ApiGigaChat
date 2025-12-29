@@ -13,11 +13,11 @@ namespace APIGigaChat
         /// <summary>
         /// Клиент ID
         /// </summary>
-        static string ClientId = "019b038f-be32-7728-9ba8-86b03afb5efc";
+        static string ClientId = "019b555b-e1a0-7983-90da-6849bb743ba8";
         /// <summary>
         /// Код авторизации
         /// </summary>
-        static string AuthorizationKey = "MDE5YjAzOGYtYmUzMi03NzI4LTliYTgtODZiMDNhZmI1ZWZjOjdlZTk5Y2MzLTFlMGEtNGFjMC1hMjI0LWMxY2ZiZjY1ZmNiMA==";
+        static string AuthorizationKey = "MDE5YjU1NWItZTFhMC03OTgzLTkwZGEtNjg0OWJiNzQzYmE4OjhhZDk3NDllLWYzNTEtNGEzZi1iNTM3LWY5MjRjZThkMDkzNA==";
         static async Task Main(string[] args)
         {
             string Token = await GetToken(ClientId, AuthorizationKey);
@@ -81,7 +81,7 @@ namespace APIGigaChat
             string Url = "https://gigachat.devices.sberbank.ru/api/v1/chat/completions";
             using (HttpClientHandler Handler = new HttpClientHandler())
             {
-                Handler.ServerCertificateCustomValidationCallback = (message, cert, chain, sslPolicyErrors) => true;
+                Handler.ServerCertificateCustomValidationCallback = (messages, cert, chain, sslPolicyErrors) => true;
                 using (HttpClient client = new HttpClient(Handler))
                 {
                     HttpRequestMessage Request = new HttpRequestMessage(HttpMethod.Post, Url);
