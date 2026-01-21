@@ -22,7 +22,7 @@ namespace GigaChatTest
         /// </summary>
         static string AuthorizationKey = "MDE5YjU1NWItZTFhMC03OTgzLTkwZGEtNjg0OWJiNzQzYmE4OjBjZDQ4ZGI3LTU2ZTQtNDkxOS04OGZlLWY5YTFlMzc1ZjczOA==";
 
-        static async Task Main(string[] args)
+        static async Task Main(string[] args) 
         {
             Console.ForegroundColor = ConsoleColor.Green;
             Console.WriteLine("Для создания изображений, перед запросом введите /img Ваш запрос \n" +
